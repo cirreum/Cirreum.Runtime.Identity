@@ -46,7 +46,7 @@ src/Cirreum.Runtime.Identity/
 └── Cirreum.Runtime.Identity.csproj
 ```
 
-`RootNamespace` = `Cirreum.Runtime`, with extension classes in `Microsoft.Extensions.Hosting` / `Microsoft.AspNetCore.Builder` for discoverability.
+`RootNamespace` = `Cirreum.Runtime`, and the extension classes are declared in `Cirreum.Runtime` too.
 
 ## Dependencies
 
